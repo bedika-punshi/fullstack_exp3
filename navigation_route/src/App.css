@@ -1,0 +1,75 @@
+/* App container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Common page layout */
+.page {
+  flex: 1;
+  padding: 40px;
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.page p {
+  font-size: 18px;
+  color: #444;
+}
+.floating-buttons {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: row;      /* ✅ makes them adjacent */
+  gap: 12px;
+  z-index: 99999;
+}
+
+
+.float-btn {
+  padding: 10px 14px;
+  background-color: #6fcf97; /* mint green */
+  color: black;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 14px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.float-btn:hover {
+  background-color: #57b883;
+}
+.home-img { width: 300px; }
+.about-img { width: 180px; }
+.contact-img { width: 160px; }
+
+/* Contact page layout */
+.contact-container {
+  display: flex;
+  align-items: center;       /* vertical center */
+  justify-content: center;   /* horizontal center */
+  gap: 40px;
+  margin-top: 40px;
+}
+
+/* Text section */
+.contact-text {
+  text-align: left;
+}
+
+/* Image section */
+.contact-image {
+  width: 160px;              /* adjust size here */
+  border-radius: 10px;
+}
+.about-text {
+  text-align: center
+}
+

@@ -1,0 +1,36 @@
+/* App container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Common page layout */
+.page {
+  flex: 1;
+  padding: 40px;
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.page p {
+  font-size: 18px;
+  color: #555;
+}
+.profile-card {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #333;
+}

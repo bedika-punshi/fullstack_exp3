@@ -1,0 +1,49 @@
+.container {
+  background-color: #ecfdf5; /* light mint */
+  padding: 32px 40px;
+  border-radius: 14px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+h2 {
+  color: #ff6fb1; /* bubblegum pink */
+  margin-bottom: 18px;
+}
+
+/* Navigation */
+nav {
+  margin-bottom: 14px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 600;
+  margin: 0 8px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+  background-color: #5eead4; /* mint */
+  color: #064e3b;
+}
+
+/* Divider */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #ff6fb1;
+  margin: 15px 0;
+}
+
+/* Page heading */
+h3 {
+  margin-top: 18px;
+  color: #374151;
+}
