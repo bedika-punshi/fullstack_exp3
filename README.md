@@ -16,9 +16,10 @@ Link / NavLink
 React Components
 
 Outcome
-<img width="1512" height="982" alt="Screenshot 2026-01-30 at 12 31 48 PM" src="https://github.com/user-attachments/assets/22fdeb19-c8e9-4aa7-ba61-910f248602fb" />
-<img width="1512" height="982" alt="Screenshot 2026-01-30 at 12 30 50 PM" src="https://github.com/user-attachments/assets/2e936a7b-93d4-43e0-8535-423374ad889f" />
-<img width="1512" height="982" alt="Screenshot 2026-01-30 at 12 31 40 PM" src="https://github.com/user-attachments/assets/27a96571-811b-457d-93ba-5bf7fc453170" />
+<img width="1512" height="982" alt="Screenshot 2026-02-03 at 10 01 46 AM" src="https://github.com/user-attachments/assets/a6d4a4e0-6e66-4f71-b7d5-57cbfcaa83cb" />
+<img width="1512" height="982" alt="Screenshot 2026-02-03 at 10 01 23 AM" src="https://github.com/user-attachments/assets/07212fc6-f150-4090-8535-9de9e4ab5827" />
+<img width="1512" height="982" alt="Screenshot 2026-02-03 at 10 01 06 AM" src="https://github.com/user-attachments/assets/f8139fcd-adfb-4327-8297-13d19fb5e722" />
+
 Navigation between pages is achieved smoothly without reloading the browser, demonstrating basic SPA routing.
 
 🔬 Experiment–2: Single Page Application with Navigation and Styling
